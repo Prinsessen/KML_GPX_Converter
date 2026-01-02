@@ -7,12 +7,13 @@ A Python script to convert KML (Keyhole Markup Language) files to GPX (GPS Excha
 - Converts KML waypoints to GPX waypoints
 - Converts KML LineStrings to GPX tracks
 - Preserves names, descriptions, and elevation data
-- No external dependencies (uses only Python standard library)
+- Real-time progress bar during conversion
+- Lightweight with minimal dependencies
 
 ## Requirements
 
 - Python 3.6 or higher
-- No external dependencies (uses only Python standard library)
+- tqdm (for progress bar visualization)
 
 ## Installation
 
@@ -22,12 +23,15 @@ git clone https://github.com/Prinsessen/KML_GPX_Converter.git
 cd KML_GPX_Converter
 ```
 
-2. Make the script executable (optional):
+2. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+3. Make the script executable (optional):
 ```bash
 chmod +x kml_to_gpx.py
 ```
-
-3. The script is ready to use! No additional packages need to be installed.
 
 ## Usage
 
