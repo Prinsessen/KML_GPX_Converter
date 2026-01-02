@@ -12,6 +12,22 @@ A Python script to convert KML (Keyhole Markup Language) files to GPX (GPS Excha
 ## Requirements
 
 - Python 3.6 or higher
+- No external dependencies (uses only Python standard library)
+
+## Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/Prinsessen/KML_GPX_Converter.git
+cd KML_GPX_Converter
+```
+
+2. Make the script executable (optional):
+```bash
+chmod +x kml_to_gpx.py
+```
+
+3. The script is ready to use! No additional packages need to be installed.
 
 ## Usage
 
