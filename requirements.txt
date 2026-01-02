@@ -1,2 +1,1 @@
-# No external dependencies required
-# This script uses only Python standard library (xml.etree.ElementTree, argparse, sys, datetime)
+tqdm>=4.66.0

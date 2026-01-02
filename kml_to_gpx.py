@@ -8,6 +8,7 @@ import argparse
 import sys
 from xml.etree import ElementTree as ET
 from datetime import datetime
+from tqdm import tqdm
 
 
 def parse_kml_coordinates(coord_string):
@@ -59,7 +60,8 @@ def kml_to_gpx(kml_file, gpx_file):
         # Try without namespace
         placemarks = root.findall('.//Placemark')
     
-    for placemark in placemarks:
+    print(f"Processing {len(placemarks)} placemarks...")
+    for placemark in tqdm(placemarks, desc="Converting", unit="placemark"):
         # Get name
         name_elem = placemark.find('kml:name', namespace)
         if name_elem is None:
